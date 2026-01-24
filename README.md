@@ -1,6 +1,7 @@
 # PaperTrail 🔬📊
 
 **Retrieval-Augmented Dataset Description Generation**
+By Maria Beatriz Silva and Sara Vargas  
 
 A fork of [AutoDDG](https://github.com/VIDA-NYU/AutoDDG) that enhances dataset descriptions by incorporating contextual information from citing research papers.
 
