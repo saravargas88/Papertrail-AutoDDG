@@ -1,6 +1,6 @@
 # PaperTrail 🔬📊
 
-Maria Beatriz Silva and Sara Vargas  //
+Maria Beatriz Silva and Sara Vargas  
 
 **Retrieval-Augmented Dataset Description Generation**
 
